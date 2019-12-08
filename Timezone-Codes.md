@@ -2,7 +2,7 @@ You can ask any nxtp server to give you the time in your current location. The t
 
 In order to do this, you must send a timezone code in the `-z` parameter. For example:
 
-`.nxtp time.nxtel.org:12300 -z=RomanceStandardTime`
+`.nxtp time.nxtel.org 12300 -z=RomanceStandardTime`
 
 will give you the current local time in Madrid, Spain. If you omit the `-z` parameter, you will automatically get UK local time, including any daylight savings currently in effect. This has the same effect as specifying `-z=GMTStandardTime`.
 
