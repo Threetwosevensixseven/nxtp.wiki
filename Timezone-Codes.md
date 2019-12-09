@@ -55,7 +55,7 @@ Please use the list of global timezones below to determine which timezone **Code
 | **Mid-AtlanticStandardTime**     | (UTC-02:00) Mid-Atlantic - Old                                | Yes      |
 | **AzoresStandardTime**           | (UTC-01:00) Azores                                            | Yes      |
 | **CapeVerdeStandardTime**        | (UTC-01:00) Cabo Verde Is.                                    | No       |
-| **UTC**                          | (UTC) Coordinated Universal Time                              | Ignores  |
+| **UTC**                          | (UTC) Coordinated Universal Time                              | Ignores* |
 | **GMT**                          | (UTC+00:00) Dublin, Edinburgh, Lisbon, London                 | Yes      |
 | **GMTStandardTime**              | (UTC+00:00) Dublin, Edinburgh, Lisbon, London                 | Yes      |
 | **GreenwichStandardTime**        | (UTC+00:00) Monrovia, Reykjavik                               | No       |
@@ -149,3 +149,5 @@ Please use the list of global timezones below to determine which timezone **Code
 | **TongaStandardTime**            | (UTC+13:00) Nuku'alofa                                        | Yes      |
 | **SamoaStandardTime**            | (UTC+13:00) Samoa                                             | Yes      |
 | **LineIslandsStandardTime**      | (UTC+14:00) Kiritimati Island                                 | No       |
+
+*Generally you should not choose **UTC**, as this deliberately ignores any DST. It will give you the UK winter time all year round, which is probably not what you wanted.
