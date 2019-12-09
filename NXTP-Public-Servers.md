@@ -1,3 +1,5 @@
-The following public NXTP servers are known to be running:
+The following public NXTP servers are known to be maintained in good order:
 
-`time.nxtel.org`
+| Server Hostname                  | Port   |
+| -------------------------------- |:------:|
+| time.nxtel.org                   | 12345  |
