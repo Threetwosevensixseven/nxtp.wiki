@@ -158,3 +158,6 @@ When you use a code which has DST, the nxtp server decides which dates the dayli
 As legislation changes, server operating systems receive automatic updates of the rules to apply, which are then automatically used by the nxtp server.
 
 Very, very occasionally, new legislation causes a new timezone code to be created. In such an event, the table on this page will be updated to reflect this. You would probably know about such changes in your own country, well before it happens.
+
+## Problems?
+If you are having difficulty getting the correct time for your location please [create a new issue](https://github.com/Threetwosevensixseven/nxtp/issues), and we will try to help.
