@@ -151,3 +151,8 @@ Please use the list of global timezones below to determine which timezone **Code
 | **LineIslandsStandardTime**      | (UTC+14:00) Kiritimati Island                                 | No       |
 
 *Generally you should not choose **UTC**, as this deliberately ignores any daylight savings time. It will give you the UK winter time all year round, which is probably not what you wanted.
+
+## Daylight Savings Time Rules
+When you use a code which has DST, the nxtp server decides which dates the daylight saving applies for, based on the current legislation in effect for every country. As legislation changes, server operating systems receive automatic updates of the rules to apply, which are then automatically updated by the nxtp server.
+
+Very, very occasionally, new legislation causes a new timezone code to be created. In such an event, the table on this page will be updated to reflect this. You would probably know about such changes in your own country, well before it happens.
