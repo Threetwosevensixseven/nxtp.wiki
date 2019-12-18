@@ -153,7 +153,7 @@ Please use the list of global timezones below to determine which timezone **Code
 *Generally you should not choose **UTC**, as this deliberately ignores any daylight savings time. It will give you the UK winter time all year round, which is probably not what you wanted.
 
 ## Daylight Savings Time Rules
-When you use a code which has DST, the nxtp server decides which dates the daylight saving applies for, based on the current legislation in effect for every country. For example, European DST starts and stops on different weeks of the year from DST in the USA.
+When you use a code which has DST, the nxtp server decides which dates the daylight saving applies for, based on the current legislation in effect for every country. For example, European DST starts and stops on different dates than it does in the USA.
 
 As legislation changes, server operating systems receive automatic updates of the rules to apply, which are then automatically used by the nxtp server.
 
