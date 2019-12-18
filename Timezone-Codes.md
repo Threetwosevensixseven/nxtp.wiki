@@ -150,4 +150,4 @@ Please use the list of global timezones below to determine which timezone **Code
 | **SamoaStandardTime**            | (UTC+13:00) Samoa                                             | Yes      |
 | **LineIslandsStandardTime**      | (UTC+14:00) Kiritimati Island                                 | No       |
 
-*Generally you should not choose **UTC**, as this deliberately ignores any DST. It will give you the UK winter time all year round, which is probably not what you wanted.
+*Generally you should not choose **UTC**, as this deliberately ignores any daylight savings time. It will give you the UK winter time all year round, which is probably not what you wanted.
