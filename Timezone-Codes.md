@@ -55,7 +55,7 @@ Please use the list of global timezones below to determine which timezone **Code
 | **Mid-AtlanticStandardTime**     | (UTC-02:00) Mid-Atlantic - Old                                | Yes      |
 | **AzoresStandardTime**           | (UTC-01:00) Azores                                            | Yes      |
 | **CapeVerdeStandardTime**        | (UTC-01:00) Cabo Verde Is.                                    | No       |
-| **UTC**                          | (UTC) Coordinated Universal Time                              | Ignores* |
+| **UTC***                         | (UTC) Coordinated Universal Time*                             | Ignores* |
 | **GMT**                          | (UTC+00:00) Dublin, Edinburgh, Lisbon, London                 | Yes      |
 | **GMTStandardTime**              | (UTC+00:00) Dublin, Edinburgh, Lisbon, London                 | Yes      |
 | **GreenwichStandardTime**        | (UTC+00:00) Monrovia, Reykjavik                               | No       |
