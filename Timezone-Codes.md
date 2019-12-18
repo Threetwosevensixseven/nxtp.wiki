@@ -4,7 +4,7 @@ In order to do this, you must send a timezone code in the `-z` parameter. For ex
 
 `.nxtp time.nxtel.org 12300 -z=RomanceStandardTime`
 
-will give you the current local time in Madrid, Spain. If you omit the `-z` parameter, you will automatically get UK local time, including any daylight savings currently in effect. This has the same effect as specifying `-z=GMTStandardTime`.
+will give you the current local time in Madrid, Spain. If you omit the `-z` parameter, you will automatically get UK local time, including any daylight savings currently in effect. This has the same effect as specifying `-z=GMT`.
 
 Please use the list of global timezones below to determine which timezone **Code** (in the first column) to use. If you are not sure, pick one which has the same UTC offset and DST applicability as your current location.
 
