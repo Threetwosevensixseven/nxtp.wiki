@@ -32,9 +32,9 @@ Future protocol versions may support additional steps in the sequence, which wil
 ## Universal Header
 Every version of the NXTP protocol supports the universal header in both the Request and Response packets.
 
-| Name | No of Bytes | Notes                                |
-|:-----|:-----------:|:------------------------------------ |
-| ProtocolVersion | 1 | The current and latest version is 1 |
+| Name            | No of Bytes  | Status    | Value/Notes                         |
+|:----------------|:------------:|:---------:|:----------------------------------- |
+| ProtocolVersion | 1            | Mandatory | The current and latest version is 1 |
 
 ## Protocol Version 1
 Protocol version 1 allows the Client Program to send a [Timezone Code](#timezone-codes), and receive the local date and time in that timezone, including any daylight savings time currently in effect.
@@ -44,4 +44,18 @@ A timezone code is an ASCII string of between 0 and 60 characters, with no space
 
 Server Programs may be written to work with different platforms or frameworks, but every Version 1 Server Program must support the 139 Timezone Codes referenced here. They may also support additional Timezone Codes.
 
-CLient Programs have no intrinsic knowledge of Timezone Codes. An optional Timezone Code may be supplied to a Client Program by the end user, but this is passed to the Server Program without any semantic validation.
+Client Programs have no intrinsic knowledge of Timezone Codes. An optional Timezone Code may be supplied to a Client Program by the end user, but this is passed to the Server Program without any semantic validation.
+
+### Version 1 Request Packet
+
+| Name            | No of Bytes  | Status    | Value/Notes                                    |
+|:----------------|:------------:|:---------:|:---------------------------------------------- |
+| ProtocolVersion | 1            | Mandatory | The value is always 1 for this protocol version|
+| TimezoneCodeLen | 1 | Mandatory | The length of TimezoneCode in bytes. Between 0 and 60     |
+| TimezoneCode    | 0..60 | Optional| One of the 139 Version 1 [Timezone Codes](https://github.com/Threetwosevensixseven/nxtp/wiki/Timezone-Codes)     |
+| RequestChecksum | 1 | Mandatory | The XOR checksum of the Request Packet, as specified [here](#version-1-checksums) |
+
+### Version 1 Response Packet
+
+### Version 1 Checksums
+
