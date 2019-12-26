@@ -4,7 +4,7 @@ While other internet time protocols such as [NTP](https://en.wikipedia.org/wiki/
 ## Terminology
 The **Client Computer** is a retro computer or other general purpose computer, who wishes to know the current time.
 
-The **Client Program** is a piece of software running on the Client Computer, whose task it is is to query the date or time from the Server Program. Usually it seeks to store the returned date or time in a temporary or permanent fashion, so that a clock running on the Client Computer can display the current time accurately.
+The **Client Program** is a piece of software running on the Client Computer, whose task it is is to query the date or time from the Server Program. Usually it seeks to store the returned date or time in a temporary or permanent fashion, so that clock software running on the Client Computer can display the current time accurately.
 
 The **Server Computer** is another computer on the public internet accessible on a published IP address or DNS hostname. Alternatively it can be a computer on a private intranet, whose address is known only to the Client Program.
 
