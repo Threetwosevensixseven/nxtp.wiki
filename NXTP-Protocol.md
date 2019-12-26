@@ -20,7 +20,7 @@ Server Programs can easily support multiple versions, since the [Universal Heade
 ## Connection Sequence
 The general connection sequence flows as follows:
 
-1. The Client Program makes a TCP connection to the Server Computer, on its listening port.
+1. The Client Program makes a TCP connection to the Server Computer, at its listening port.
 1. Client Program sends a well-formed NXTP protocol Request packet.
 1. Server Program validates any or all aspects of the Request packet.
 1. 1. If valid, the Server Program sends a well-formed Response packet for the same protocol version as the Request.
