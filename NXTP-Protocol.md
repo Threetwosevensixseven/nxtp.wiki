@@ -51,7 +51,7 @@ Client Programs have no intrinsic knowledge of Timezone Codes. An optional Timez
 |:----------------|:------------:|:---------:|:---------------------------------------------- |
 | ProtocolVersion | 1            | Mandatory | The value is always 1 for this protocol version|
 | TimezoneCodeLen | 1 | Mandatory | The length of TimezoneCode in bytes. Between 0 and 60     |
-| TimezoneCode    | 0..60 | Optional| One of the 139 Version 1 [Timezone Codes](https://github.com/Threetwosevensixseven/nxtp/wiki/Timezone-Codes). If not supplied the Server Program must return Greenwich Mean Time (as if the Client Program has supplied a Timezone Code of `GMT`.     |
+| TimezoneCode    | 0..60 | Optional| One of the 139 Version 1 [Timezone Codes](https://github.com/Threetwosevensixseven/nxtp/wiki/Timezone-Codes). If not supplied the Server Program must return Greenwich Mean Time (as if the Client Program had supplied a Timezone Code value of `GMT`).     |
 | RequestChecksum | 1 | Mandatory | The [XOR checksum](#version-1-checksums) of the Request Packet |
 
 ### Version 1 Response Packet
@@ -73,8 +73,26 @@ They consist of a cumulative [exclusive-or](https://en.wikipedia.org/wiki/Exclus
 
 #### Initial Seed Value
 
-The Initial Seed Value for the Version 1 Protocol is the byte value 123.
+The Initial Seed Value for the Version 1 Protocol is the byte value 123 (decimal).
 
 ### Example Requests
+This Request packet gets the Date and Time in the default `GMT` zone:
+
+| Name            | No of Bytes | Value                                  |
+|:----------------|:-----------:|:-------------------------------------- |
+| ProtocolVersion | 1           | 1 |
+| TimezoneCodeLen | 1           | 0 |
+| TimezoneCode    | 0           | <Empty>    |
+| RequestChecksum | 1           | 123 ^ 1 ^ 0 = **122** |
+
+This Request packet gets the Date and Time in the `EasternStandardTime` zone.
+
+| Name            | No of Bytes | Value                                  |
+|:----------------|:-----------:|:-------------------------------------- |
+| ProtocolVersion | 1           | 1 |
+| TimezoneCodeLen | 1           | 0 |
+| TimezoneCode    | 0           | EasternStandardTime |
+| RequestChecksum | 1           | 123 ^ 1 ^ 10 ^ E ^ a ^ s ^ t ^ e ^ r ^ n ^ S ^ t ^ a ^ n ^ d ^ a ^ r ^ d ^ T ^ i ^ m ^ e  = **117** |
 
 
+010A0832352F31322F3230313932313A34333A323575
