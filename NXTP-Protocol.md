@@ -25,10 +25,10 @@ The general connection sequence flows as follows:
 1. Server Program validates any or all aspects of the Request packet.
 1. 1. If valid, the Server Program sends a well-formed Response packet for the same protocol version as the Request.
    1. If invalid, the Server Program doesn't send anything.
+1. The Server Program closes the TCP connection.
 1. If a Response packet was sent, the Client Program validates any or all aspects of the Response packet.
 1. 1. If valid, the Client Program displays and/or stores the received Date and Time.
    1. If invalid, the Client Program displays an error message. 
-1. The Server Program closes the TCP connection.
 1. The Client Program closes the TCP connection.
 
 Future protocol versions may support additional steps or alternative sequences, which will be detailed in the documentation for that protocol version.
