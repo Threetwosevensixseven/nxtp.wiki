@@ -69,7 +69,7 @@ Date and Time are fixed in the specified formats, as these correspond to the fix
 ### Version 1 Checksums
 Version 1 checksums are calculated for both the Request Packet and the Response Packet.
 
-They consist of a cumulative [exclusive-or](https://en.wikipedia.org/wiki/Exclusive_or) transformation of a set consisting of Initial Seed Value plus all the bytes or the Response or Request, except the final Checksum byte itself.
+They consist of a cumulative [exclusive-or](https://en.wikipedia.org/wiki/Exclusive_or) transformation of a set consisting of Initial Seed Value plus all the bytes of the Response or Request, except the final Checksum byte itself.
 
 #### Initial Seed Value
 
