@@ -85,7 +85,7 @@ This Request packet gets the Date and Time in the default `GMT` zone:
 | TimezoneCode    | 0           |   |
 | RequestChecksum | 1           | 123 ^ 1 ^ 0 = **122** |
 
-This Request packet gets the Date and Time in the `EasternStandardTime` zone.
+This Request packet gets the Date and Time in the `EasternStandardTime` zone:
 
 | Name            | No of Bytes | Value                                  |
 |:----------------|:-----------:|:-------------------------------------- |
@@ -94,7 +94,7 @@ This Request packet gets the Date and Time in the `EasternStandardTime` zone.
 | TimezoneCode    | 19          | `EasternStandardTime` |
 | RequestChecksum | 1           | 123 ^ 1 ^ 19 ^ `E` ^ `a` ^ `s` ^ `t` ^ `e` ^ `r` ^ `n` ^ `S` ^ `t` ^ `a` ^ `n` ^ `d` ^ `a` ^ `r` ^ `d` ^ `T` ^ `i` ^ `m` ^ `e`  = **61** |
 
-This Response packet returns a Date of `25/12/2019` and a Time of `21:43:25`.
+This Response packet returns a Date of `25/12/2019` and a Time of `21:43:25`:
 
 | Name             | No of Bytes | Value                                  |
 |:-----------------|:-----------:|:-------------------------------------- |
