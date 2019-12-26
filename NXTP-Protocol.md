@@ -29,7 +29,7 @@ The general connection sequence flows as follows:
 1. 1. If valid, the Client Program displays and/or stores the received Date and Time.
    1. If invalid, the Client Program displays an error message. 
 1. The Server Program closes the TCP connection.
-1, The Client Program closes the TCP connection.
+1. The Client Program closes the TCP connection.
 
 Future protocol versions may support additional steps or alternative sequences, which will be detailed in the documentation for that protocol version.
 
