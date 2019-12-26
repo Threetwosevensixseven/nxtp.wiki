@@ -30,7 +30,7 @@ The general connection sequence is always as follows:
 Future protocol versions may support additional steps in the sequence, which will be detailed in the documentation for that protocol version.
 
 ## Universal Header
-Every version of the NXTP protocol supports the universal header in both the Request and Response packets. THe Universal Header is the first byte of both the Request and Response packets.
+Every version of the NXTP protocol supports the universal header in both the Request and Response packets. The Universal Header is the first byte of both the Request and Response packets.
 
 | Name            | No of Bytes  | Status    | Value/Notes                         |
 |:----------------|:------------:|:---------:|:----------------------------------- |
