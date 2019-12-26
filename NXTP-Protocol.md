@@ -17,8 +17,8 @@ Client Programs can choose which version to implement, and can have a reasonable
 
 Server Programs can easily support multiple versions, since the [Universal Header](#universal-header) can be tested before detailed protocol validation.
 
-## Connection Sequence
-The general connection sequence flows as follows:
+## Workflow
+The general worflow sequence of Client and Server interactions is as follows:
 
 1. The Client Program makes a TCP connection to the Server Computer, at its listening port.
 1. Client Program sends a well-formed NXTP protocol Request packet.
