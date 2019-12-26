@@ -41,7 +41,8 @@ Every version of the NXTP protocol supports the universal header in both the Req
 | ProtocolVersion | 1            | Mandatory | The current and latest version is 1 |
 
 ## Protocol Version 1
-Protocol version 1 allows the Client Program to send a [Timezone Code](#timezone-codes), and receive the local date and time in that timezone, including any daylight savings time currently in effect.
+### Goal
+Protocol version 1 allows the Client Program to send a [Timezone Code](#timezone-codes), and receive the local Date and Time in that timezone, including any daylight savings time currently in effect.
 
 ### Timezone Codes
 A timezone code is an ASCII string of between 0 and 60 characters, with no spaces. The reference Server Program implementation recognises a list of 139 codes listed [here](https://github.com/Threetwosevensixseven/nxtp/wiki/Timezone-Codes), which broadly correspond to the list returned by the .NET Core 3.0 [TimeZoneInfo.GetSystemTimeZones](https://docs.microsoft.com/en-us/dotnet/api/system.timezoneinfo.getsystemtimezones?view=netcore-3.0) API (with a few additional aliases), although the .NET Core codes contain spaces, whereas the NXTP Timezone Codes do not.
