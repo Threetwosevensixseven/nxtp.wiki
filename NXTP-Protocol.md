@@ -47,15 +47,34 @@ Server Programs may be written to work with different platforms or frameworks, b
 Client Programs have no intrinsic knowledge of Timezone Codes. An optional Timezone Code may be supplied to a Client Program by the end user, but this is passed to the Server Program without any semantic validation.
 
 ### Version 1 Request Packet
-
 | Name            | No of Bytes  | Status    | Value/Notes                                    |
 |:----------------|:------------:|:---------:|:---------------------------------------------- |
 | ProtocolVersion | 1            | Mandatory | The value is always 1 for this protocol version|
 | TimezoneCodeLen | 1 | Mandatory | The length of TimezoneCode in bytes. Between 0 and 60     |
-| TimezoneCode    | 0..60 | Optional| One of the 139 Version 1 [Timezone Codes](https://github.com/Threetwosevensixseven/nxtp/wiki/Timezone-Codes)     |
-| RequestChecksum | 1 | Mandatory | The XOR checksum of the Request Packet, as specified [here](#version-1-checksums) |
+| TimezoneCode    | 0..60 | Optional| One of the 139 Version 1 [Timezone Codes](https://github.com/Threetwosevensixseven/nxtp/wiki/Timezone-Codes). If not supplied the Server Program must return Greenwich Mean Time (as if the Client Program has supplied a Timezone Code of `GMT`.     |
+| RequestChecksum | 1 | Mandatory | The [XOR checksum](#version-1-checksums) of the Request Packet |
 
 ### Version 1 Response Packet
+| Name            | No of Bytes  | Status    | Value/Notes                                    |
+|:----------------|:------------:|:---------:|:---------------------------------------------- |
+| ProtocolVersion | 1            | Mandatory | The value is always 1 for this protocol version|
+| DateLen| 1 | Mandatory | The length of Date in bytes. This value is always 10     |
+| TimeLen| 1 | Mandatory | The length of Time in bytes. This value is always 8     |
+| Date| 1 | Mandatory | A calendar date, in [`dd/MM/yyyy` format](https://docs.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings) |
+| Time| 1 | Mandatory | A time of day, in [`HH:mm:ss` format](https://docs.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings) |
+| ResponseChecksum | 1 | Mandatory | The [XOR checksum](#version-1-checksums) of the ResponsePacket |
+
+Date and Time are fixed in the specified formats, as these correspond to the fixed input formats of the reference ZX Spectrum Next Client Program. International Client Programs should also expect to receive times in these fixed formats. Suitable transformations can be made by the Client Program after successful receipt of the Response Packet.
 
 ### Version 1 Checksums
+Version 1 checksums are calculated for both the Request Packet and the Response Packet.
+
+They consist of a cumulative [exclusive-or](https://en.wikipedia.org/wiki/Exclusive_or) transformation of a set consisting of Initial Seed Value plus all the bytes or the Response or Request, except the final Checksum byte itself.
+
+#### Initial Seed Value
+
+The Initial Seed Value for the Version 1 Protocol is the byte value 123.
+
+### Example Requests
+
 
