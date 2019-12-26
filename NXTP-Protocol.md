@@ -18,7 +18,7 @@ Client Programs can choose which version to implement, and can have a reasonable
 Server Programs can easily support multiple versions, since the [Universal Header](#universal-header) can be tested before detailed protocol validation.
 
 ## Connection Sequence
-The general connection sequence is always as follows:
+The general connection sequence flows as follows:
 
 1. The Client Program makes a TCP connection to the Server Computer, on its listening port.
 1. Client Program sends a well-formed NXTP protocol Request packet.
@@ -26,12 +26,12 @@ The general connection sequence is always as follows:
 1. 1. If valid, the Server Program sends a well-formed Response packet for the same protocol version as the Request.
    1. If invalid, the Server Program doesn't send anything.
 1. If a Response packet was sent, the Client Program validates any or all aspects of the Response packet.
-1. 1. If valid, the Client Program displays and or stores the received Date and Time.
+1. 1. If valid, the Client Program displays and/or stores the received Date and Time.
    1. If invalid, the Client Program displays an error message. 
 1. The Server Program closes the TCP connection.
 1, The Client Program closes the TCP connection.
 
-Future protocol versions may support additional steps in the sequence, which will be detailed in the documentation for that protocol version.
+Future protocol versions may support additional steps or alternative sequences, which will be detailed in the documentation for that protocol version.
 
 ## Universal Header
 Every version of the NXTP protocol supports the universal header in both the Request and Response packets. The Universal Header is the first byte of both the Request and Response packets.
