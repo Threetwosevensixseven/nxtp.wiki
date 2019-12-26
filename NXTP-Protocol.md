@@ -36,7 +36,7 @@ Future protocol versions may support additional steps or alternative sequences, 
 ## Universal Header
 Every version of the NXTP protocol supports the universal header in both the Request and Response packets. The Universal Header is the first byte of both the Request and Response packets.
 
-| Name            | No of Bytes  | Status    | Value/Notes                         |
+| Field Name      | No of Bytes  | Status    | Value/Notes                         |
 |:----------------|:------------:|:---------:|:----------------------------------- |
 | ProtocolVersion | 1            | Mandatory | The current and latest version is 1 |
 
@@ -51,7 +51,7 @@ Server Programs may be written to work with different platforms or frameworks, b
 Client Programs have no intrinsic knowledge of Timezone Codes. An optional Timezone Code may be supplied to a Client Program by the end user, but this is passed to the Server Program without any semantic validation.
 
 ### Version 1 Request Packet
-| Name            | No of Bytes  | Status    | Value/Notes                                    |
+| Field Name      | No of Bytes  | Status    | Value/Notes                                    |
 |:----------------|:------------:|:---------:|:---------------------------------------------- |
 | ProtocolVersion | 1            | Mandatory | The value is always 1 for this protocol version|
 | TimezoneCodeLen | 1 | Mandatory | The length of TimezoneCode in bytes. Between 0 and 60     |
@@ -59,7 +59,7 @@ Client Programs have no intrinsic knowledge of Timezone Codes. An optional Timez
 | RequestChecksum | 1 | Mandatory | The [XOR checksum](#version-1-checksums) of the Request Packet |
 
 ### Version 1 Response Packet
-| Name            | No of Bytes  | Status    | Value/Notes                                    |
+| Field Name      | No of Bytes  | Status    | Value/Notes                                    |
 |:----------------|:------------:|:---------:|:---------------------------------------------- |
 | ProtocolVersion | 1            | Mandatory | The value is always 1 for this protocol version|
 | DateLen| 1 | Mandatory | The length of Date in bytes. This value is always 10     |
@@ -82,7 +82,7 @@ The Initial Seed Value for the Version 1 Protocol is the byte value 123 (decimal
 ### Examples
 This Request packet gets the Date and Time in the default `GMT` zone:
 
-| Name            | No of Bytes | Value                                  |
+| Field Name      | No of Bytes | Value                                  |
 |:----------------|:-----------:|:-------------------------------------- |
 | ProtocolVersion | 1           | 1 |
 | TimezoneCodeLen | 1           | 0 |
@@ -91,7 +91,7 @@ This Request packet gets the Date and Time in the default `GMT` zone:
 
 This Request packet gets the Date and Time in the `EasternStandardTime` zone:
 
-| Name            | No of Bytes | Value                                  |
+| Field Name      | No of Bytes | Value                                  |
 |:----------------|:-----------:|:-------------------------------------- |
 | ProtocolVersion | 1           | 1  |
 | TimezoneCodeLen | 1           | 19 |
@@ -100,7 +100,7 @@ This Request packet gets the Date and Time in the `EasternStandardTime` zone:
 
 This Response packet returns a Date of `25/12/2019` and a Time of `21:43:25`:
 
-| Name             | No of Bytes | Value                                  |
+| Field Name       | No of Bytes | Value                                  |
 |:-----------------|:-----------:|:-------------------------------------- |
 | ProtocolVersion  | 1           | 1  |
 | DateLen          | 1           | 10 |
