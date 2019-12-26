@@ -75,14 +75,14 @@ They consist of a cumulative [exclusive-or](https://en.wikipedia.org/wiki/Exclus
 
 The Initial Seed Value for the Version 1 Protocol is the byte value 123 (decimal).
 
-### Example Requests
+### Examples
 This Request packet gets the Date and Time in the default `GMT` zone:
 
 | Name            | No of Bytes | Value                                  |
 |:----------------|:-----------:|:-------------------------------------- |
 | ProtocolVersion | 1           | 1 |
 | TimezoneCodeLen | 1           | 0 |
-| TimezoneCode    | 0           | <Empty>    |
+| TimezoneCode    | 0           |   |
 | RequestChecksum | 1           | 123 ^ 1 ^ 0 = **122** |
 
 This Request packet gets the Date and Time in the `EasternStandardTime` zone.
@@ -91,8 +91,20 @@ This Request packet gets the Date and Time in the `EasternStandardTime` zone.
 |:----------------|:-----------:|:-------------------------------------- |
 | ProtocolVersion | 1           | 1 |
 | TimezoneCodeLen | 1           | 0 |
-| TimezoneCode    | 0           | EasternStandardTime |
-| RequestChecksum | 1           | 123 ^ 1 ^ 10 ^ E ^ a ^ s ^ t ^ e ^ r ^ n ^ S ^ t ^ a ^ n ^ d ^ a ^ r ^ d ^ T ^ i ^ m ^ e  = **117** |
+| TimezoneCode    | 0           | `EasternStandardTime` |
+| RequestChecksum | 1           | 123 ^ 1 ^ 10 ^ E ^ a ^ s ^ t ^ e ^ r ^ n ^ S ^ t ^ a ^ n ^ d ^ a ^ r ^ d ^ T ^ i ^ m ^ e  = **61** |
 
+This Response packet returns a Date of `25/12/2019` and a Time of `21:43:25`.
+
+| Name             | No of Bytes | Value                                  |
+|:-----------------|:-----------:|:-------------------------------------- |
+| ProtocolVersion  | 1           | 1  |
+| DateLen          | 1           | 10 |
+| TimeLen          | 1           | 8 |
+| Date             | 10          | `25/12/2019` |
+| Time             | 8           |`21:43:25` |
+| ResponseChecksum | 1           | 123 ^ 1 ^ 10 ^ 8 ^ `2` ^ `5` ^ `/` ^ `1` ^ `2` ^ `/` ^ `2` ^ `0` ^ `1` ^ `9 ^ `2` ^ `1` ^ `:` ^ `4` ^ `3` ^ `:` ^ `2` ^ `5` = **61** |
 
 010A0832352F31322F3230313932313A34333A323575
+
+
