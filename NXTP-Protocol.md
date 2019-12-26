@@ -13,19 +13,23 @@ The **Server Program** is a piece of software running on the Server Computer, wh
 ## Protocol Versioning
 NXTP is a versioned protocol. This allows each version to be simple and well-defined, yet the protocol as a whole can be extended as necessary. 
 
-Clients can choose which version to implement, and can have a reasonable expectation that public servers will support their chosen version. 
+Client Programs can choose which version to implement, and can have a reasonable expectation that public servers will support their chosen version. 
 
-Servers can easily support multiple versions, since the [Universal Header](#universal-header) can be tested before detailed protocol validation.
+Server Programs can easily support multiple versions, since the [Universal Header](#universal-header) can be tested before detailed protocol validation.
 
 ## Connection Sequence
 The general connection sequence is always as follows:
 
 1. The Client Program makes a TCP connection to the Server Computer, on its listening port.
 1. Client Program sends a well-formed NXTP protocol Request packet.
-1. Server Program validates the Request packet.
+1. Server Program validates any or all aspects of the Request packet.
 1. 1. If valid, the Server Program sends a well-formed Response packet for the same protocol version as the Request.
    1. If invalid, the Server Program doesn't send anything.
+1. If a Response packet was sent, the Client Program validates any or all aspects of the Response packet.
+1. 1. If valid, the Client Program displays and or stores the received Date and Time.
+   1. If invalid, the Client Program displays an error message. 
 1. The Server Program closes the TCP connection.
+1, The Client Program closes the TCP connection.
 
 Future protocol versions may support additional steps in the sequence, which will be detailed in the documentation for that protocol version.
 
