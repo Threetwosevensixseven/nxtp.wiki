@@ -60,13 +60,13 @@ Client Programs have no intrinsic knowledge of Timezone Codes. An optional Timez
 | RequestChecksum | 1 | Mandatory | The [XOR checksum](#version-1-checksums) of the Request Packet |
 
 ### Version 1 Response Packet
-| Field Name      | No of Bytes  | Status    | Value/Notes                                    |
-|:----------------|:------------:|:---------:|:---------------------------------------------- |
-| ProtocolVersion | 1            | Mandatory | The value is always 1 for this protocol version|
-| DateLen| 10 | Mandatory | The length of Date in bytes. This value is always 10     |
-| TimeLen| 8  | Mandatory | The length of Time in bytes. This value is always 8     |
-| Date| 1 | Mandatory | A calendar date, in [`dd/MM/yyyy` format](https://docs.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings) |
-| Time| 1 | Mandatory | A time of day, in [`HH:mm:ss` format](https://docs.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings) |
+| Field Name       | No of Bytes  | Status    | Value/Notes                                    |
+|:-----------------|:------------:|:---------:|:---------------------------------------------- |
+| ProtocolVersion  | 1            | Mandatory | The value is always 1 for this protocol version|
+| DateLen| 1       | Mandatory | The length of Date in bytes. This value is always 10     |
+| TimeLen| 1       | Mandatory | The length of Time in bytes. This value is always 8     |
+| Date   | 8       | Mandatory | A calendar date, in [`dd/MM/yyyy` format](https://docs.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings) |
+| Time   | 10      | Mandatory | A time of day, in [`HH:mm:ss` format](https://docs.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings) |
 | ResponseChecksum | 1 | Mandatory | The [XOR checksum](#version-1-checksums) of the Response Packet |
 
 Date and Time are fixed in the specified formats, as these correspond to the fixed input formats of the reference ZX Spectrum Next Client Program. International Client Programs should also expect to receive times in these fixed formats. Suitable transformations can be made by the Client Program after successful receipt of the Response Packet.
