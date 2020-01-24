@@ -1,9 +1,9 @@
 # nxtp (Network neXt Time Protocol)
-*nxtp* is an easy way of setting your local time on retro computers equipped a RTC (Real Time Clock) and a network interface. It is similar to the well-known [NTP Network Time Protocol](https://en.wikipedia.org/wiki/Network_Time_Protocol) but faster and more lightweight, and simpler to implement on retro computers.
+*nxtp* is an easy way of setting your local time on retro computers equipped with a RTC (Real Time Clock) and a network interface. It is similar to the well-known [NTP Network Time Protocol](https://en.wikipedia.org/wiki/Network_Time_Protocol) but faster and more lightweight, and simpler to implement on retro computers.
 
 ## *nxtp* Client
 
-An `.nxtp` dot command client for the [ZX Spectrum Next](https://www.specnext.com/about/)™ is provided, written in Z80N assembly language. You may add a command to your `AUTOEXEC.BAS` BASIC startup program to automatically sync the time whenever you boot into NextZXOS. Your Next must be equipped with an [RTC](https://www.maximintegrated.com/en/products/analog/real-time-clocks/DS1307.html) and [ESP8266-01 wifi module](https://en.wikipedia.org/wiki/ESP8266) in order to use *nxtp*.
+An `.nxtp` dot command client for the [ZX Spectrum Next](https://www.specnext.com/about/)™ is provided, written in Z80N assembly language. You may add a command to your `AUTOEXEC.BAS` BASIC startup program to automatically sync the time whenever you boot into NextZXOS. Your Next must have an [RTC](https://www.maximintegrated.com/en/products/analog/real-time-clocks/DS1307.html) and [ESP8266-01 wifi module](https://en.wikipedia.org/wiki/ESP8266) fitted in order to use *nxtp*.
 
 You can tell *nxtp* to [set the local time in your own timezone](https://github.com/Threetwosevensixseven/nxtp/wiki/Timezone-Codes), including any daylight savings time currently in effect.
 
