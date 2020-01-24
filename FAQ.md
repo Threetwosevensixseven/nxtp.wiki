@@ -3,7 +3,7 @@
 
 ## *nxtp* Client
 
-An `.nxtp` dot command client for the [ZX Spectrum Next](https://www.specnext.com/about/)™ is provided, written in Z80N assembly language. You may add a command to your `AUTOEXEC.BAS` BASIC startup program to automatically sync the time whenever you boot into NextZXOS. Your Next must be equipped with a RTC in order to use *nxtp*.
+An `.nxtp` dot command client for the [ZX Spectrum Next](https://www.specnext.com/about/)™ is provided, written in Z80N assembly language. You may add a command to your `AUTOEXEC.BAS` BASIC startup program to automatically sync the time whenever you boot into NextZXOS. Your Next must be equipped with an [RTC](https://www.maximintegrated.com/en/products/analog/real-time-clocks/DS1307.html) and [ESP8266-01 wifi module](https://en.wikipedia.org/wiki/ESP8266) in order to use *nxtp*.
 
 You can tell *nxtp* to [set the local time in your own timezone](https://github.com/Threetwosevensixseven/nxtp/wiki/Timezone-Codes), including any daylight savings time currently in effect.
 
@@ -16,6 +16,8 @@ To sync date and time every time you boot your Next, set up `AUTOEXEC.BAS` as de
 ## *nxtp* Server
 
 The server is written in C# using .NET Core 3.0, and can be hosted on any Windows, Mac or linux computer. You may use the public server hosted by the Next team, or run your own private copy of the server on your PC. You may also run the server on a Raspberry Pi running Raspbian. It is lightweight enough to run on a wifi-equipped Raspberry Pi Zero W.
+
+A list of all known public servers is available [here](https://github.com/Threetwosevensixseven/nxtp/wiki/NXTP-Public-Servers).
 
 ## Protocol
 
