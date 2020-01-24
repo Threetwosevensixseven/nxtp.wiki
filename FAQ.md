@@ -1,5 +1,5 @@
 # nxtp (Network neXt Time Protocol)
-*nxtp* is an easy way of setting your local time on retro computers equipped a RTC (Real Time Clock) and a network interface. It is similar to the well-known NTP Network Time Protocol but faster and more lightweight, and simpler to implement on retro computers.
+*nxtp* is an easy way of setting your local time on retro computers equipped a RTC (Real Time Clock) and a network interface. It is similar to the well-known [NTP Network Time Protocol](https://en.wikipedia.org/wiki/Network_Time_Protocol) but faster and more lightweight, and simpler to implement on retro computers.
 
 ## *nxtp* Client
 
