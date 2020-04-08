@@ -61,6 +61,7 @@ Please use the list of global timezones below to determine which timezone **Code
 | **GreenwichStandardTime**        | (UTC+00:00) Monrovia, Reykjavik                               | No       |
 | **W.EuropeStandardTime**         | (UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna  | Yes      |
 | **CentralEuropeStandardTime**    | (UTC+01:00) Belgrade, Bratislava, Budapest, Ljubljana, Prague | Yes      |
+| **CET**                          | (UTC+01:00) Belgrade, Bratislava, Budapest, Ljubljana, Prague | Yes      |
 | **RomanceStandardTime**          | (UTC+01:00) Brussels, Copenhagen, Madrid, Paris               | Yes      |
 | **MoroccoStandardTime**          | (UTC+01:00) Casablanca                                        | Yes      |
 | **SaoTomeStandardTime**          | (UTC+01:00) Sao Tome                                          | Yes      |
