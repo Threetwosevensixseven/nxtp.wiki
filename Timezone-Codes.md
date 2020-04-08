@@ -31,6 +31,7 @@ Please use the list of global timezones below to determine which timezone **Code
 | **SAPacificStandardTime**        | (UTC-05:00) Bogota, Lima, Quito, Rio Branco                   | No       |
 | **EasternStandardTime(Mexico)**  | (UTC-05:00) Chetumal                                          | Yes      |
 | **EasternStandardTime**          | (UTC-05:00) Eastern Time (US & Canada)                        | Yes      |
+| **EST**                          | (UTC-05:00) Eastern Time (US & Canada)                        | Yes      |
 | **HaitiStandardTime**            | (UTC-05:00) Haiti                                             | Yes      |
 | **CubaStandardTime**             | (UTC-05:00) Havana                                            | Yes      |
 | **USEasternStandardTime**        | (UTC-05:00) Indiana (East)                                    | Yes      |
