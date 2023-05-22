@@ -27,7 +27,7 @@ Did it work? If not, raise a github [issue](https://github.com/Threetwosevensixs
 
 By default, `AUTOEXEC.BAS` program stay in memory after executing. If you wanted to clear the program then you could add `ERASE` as the last line.
 
-If you ever wanted to skip autorunning your `AUTOEXEC.BAS`, you can hold BREAK (CAPS+SPACE or ESCAPE on ps/2) while resetting or powering on. The program will still be loaded, but will not autorun.
+If you ever wanted to skip autorunning your `AUTOEXEC.BAS`, you can hold BREAK (pr CAPS+SPACE on rubber keyboard, or ESCAPE on ps/2) while resetting or powering on. The program will still be loaded, but will not autorun.
 
 nxtp raises ZX BASIC error reports if any errors are encountered. This lets you use `ON ERROR` creatively to handle the error. For example you could try running nxtp a second time. If you wanted to ignore any errors and carry on with the rest of your `AUTOEXEC.BAS`, you could do something like this:
 
