@@ -15,6 +15,16 @@ If you have never used `AUTOEXEC.BAS`, do the following:
 999 SAVE "c:/NextZXOS/autoexec.bas" LINE 0
 </pre>
 
+<pre>
+ 10 ON ERROR GO TO 30
+ 20 .nxtp time.nxtel.org 12300
+ 30 ON ERROR
+ 40 ERASE
+999 SAVE "c:/NextZXOS/autoexec.bas" LINE 0
+</pre>
+
+
+
 5. Type this line at the prompt to save your `AUTOEXEC.BAS` program:
 
 <pre>
