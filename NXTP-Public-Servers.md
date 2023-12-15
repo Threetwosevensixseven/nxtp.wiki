@@ -1,7 +1,7 @@
 The following public NXTP servers are known to be maintained in good order:
 
 | Server Hostname                  | Port   | Location    | Notes |
-| -------------------------------- |:------:| ----------- | ----- |
+| -------------------------------- |:------:|:-----------:| ----- |
 | time.nxtel.org                   | 12300  | London, UK  | Official Next Team server |
 | uk.time.specnext.dev             | 12300  | York, UK    | Official Next Team server |
 | us.time.specnext.dev             | 12300  | Fremont, CA | Official Next Team server |
