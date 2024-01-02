@@ -11,7 +11,7 @@ If you have never used `AUTOEXEC.BAS`, do the following:
 
 <pre>
  10 .nxtp time.nxtel.org 12300 -z=MYTIMEZONECODE
- 20 ERASE
+ 20 GO TO 10000
 999 SAVE "c:/NextZXOS/autoexec.bas" LINE 0
 </pre>
 
