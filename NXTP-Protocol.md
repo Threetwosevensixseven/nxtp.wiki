@@ -49,7 +49,9 @@ A timezone code is an ASCII string of between 0 and 60 characters, with no space
 
 Server Programs may be written to work with different platforms or frameworks, but every Version 1 Server Program must support the 139 Timezone Codes referenced here. They may also support additional Timezone Codes.
 
-Client Programs have no intrinsic knowledge of Timezone Codes. An optional Timezone Code may be supplied to a Client Program by the end user, but this is passed to the Server Program without any semantic validation. We must also bear in mind that while retro computers may have Real Time Clock chips, they very likely have no intrinsic knowledge of [Coordinated Universal Time](https://en.wikipedia.org/wiki/Coordinated_Universal_Time), [Daylight Saving Time](https://en.wikipedia.org/wiki/Daylight_saving_time), the large [IANA Time Zone Database](https://www.iana.org/time-zones), business rules for working with the Database, or means to update the Database with national legislative changes. So the intent of the NXTP protocol is to offload that work to more capable computers on the internet.
+Client Programs have no intrinsic knowledge of Timezone Codes. An optional Timezone Code may be supplied to a Client Program by the end user, but this is passed to the Server Program without any semantic validation. 
+
+We must also bear in mind that while retro computers may have Real Time Clock chips, they very likely have no intrinsic knowledge of [Coordinated Universal Time](https://en.wikipedia.org/wiki/Coordinated_Universal_Time), [Daylight Saving Time](https://en.wikipedia.org/wiki/Daylight_saving_time), the [IANA Time Zone Database](https://www.iana.org/time-zones), business rules for working with the Database, or means to update the Database with national legislative changes. And it would be unreasonable to expect them to do so, given the size and complexity of the database. So the intent of the NXTP protocol is to offload that work to more capable computers on the internet.
 
 ### Version 1 Request Packet
 | Field Name      | No of Bytes  | Status    | Value/Notes                                    |
